@@ -1,0 +1,98 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: linear-gradient(120deg, #1f1c2c, #928dab);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+/* Container */
+.container {
+    max-width: 900px;
+    width: 100%;
+}
+
+/* Profile Card */
+.profile-card {
+    display: flex;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    align-items: center;
+    backdrop-filter: blur(10px);
+}
+
+.profile-image img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid #00ff9d;
+    object-fit: cover;
+    margin-right: 25px;
+}
+
+.profile-info h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #00ff9d;
+}
+
+.profile-info p {
+    margin-bottom: 5px;
+}
+
+/* Card Style for About, Hobbies, Contact */
+.about-card,
+.hobbies-card,
+.contact-card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    backdrop-filter: blur(10px);
+}
+
+.about-card h2,
+.hobbies-card h2,
+.contact-card h2 {
+    color: #00bfff;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #00bfff;
+    display: inline-block;
+}
+
+.hobbies-card ul {
+    list-style: none;
+}
+
+.hobbies-card li {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+/* Links */
+a {
+    color: #00ff9d;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #ccc;
+    font-size: 0.9rem;
+}
